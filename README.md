@@ -2,7 +2,7 @@
 
 An online-learning agent that learns to read and exploit its opponent mid-match, with no pre-training.
 
-It plays Google DeepMind's multi-agent RL benchmark from [Lanctot et al. (2023)](https://arxiv.org/abs/2303.03196): 1,000-throw matches of Rock-Paper-Scissors against 43 tournament bots, a population that the paper's RL and LLM agents could not top.
+It plays DeepMind's multi-agent RL benchmark from [Lanctot et al. (2023)](https://arxiv.org/abs/2303.03196): 1,000-throw matches of Rock-Paper-Scissors against 43 tournament bots, a population that the paper's RL and LLM agents could not top.
 
 **Results:** +224 average return per match, **4th of 44** in a round robin with the bots, at under 1 ms per move.
 
