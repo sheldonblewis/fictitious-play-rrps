@@ -1,0 +1,187 @@
+{
+  "rank_among_44": 4,
+  "leaderboard": [
+    {
+      "player": "greenberg",
+      "return": 290.3
+    },
+    {
+      "player": "iocainebot",
+      "return": 253.3
+    },
+    {
+      "player": "phasenbott",
+      "return": 233.3
+    },
+    {
+      "player": "this agent",
+      "return": 224.2
+    },
+    {
+      "player": "halbot",
+      "return": 211.9
+    },
+    {
+      "player": "mod1bot",
+      "return": 205.8
+    },
+    {
+      "player": "biopic",
+      "return": 197.9
+    },
+    {
+      "player": "robertot",
+      "return": 179.3
+    },
+    {
+      "player": "russrocker4",
+      "return": 169.2
+    },
+    {
+      "player": "boom",
+      "return": 166.7
+    },
+    {
+      "player": "predbot",
+      "return": 166.6
+    },
+    {
+      "player": "shofar",
+      "return": 152.7
+    },
+    {
+      "player": "granite",
+      "return": 147.1
+    },
+    {
+      "player": "actr_lag2_decay",
+      "return": 146.7
+    },
+    {
+      "player": "marble",
+      "return": 146.6
+    },
+    {
+      "player": "sweetrock",
+      "return": 144.7
+    },
+    {
+      "player": "piedra",
+      "return": 139.6
+    },
+    {
+      "player": "sunNervebot",
+      "return": 136.3
+    },
+    {
+      "player": "mixed_strategy",
+      "return": 121.7
+    },
+    {
+      "player": "zq_move",
+      "return": 119.9
+    },
+    {
+      "player": "antirotnbot",
+      "return": 119.3
+    },
+    {
+      "player": "markovbails",
+      "return": 111.7
+    },
+    {
+      "player": "markov5",
+      "return": 109.8
+    },
+    {
+      "player": "multibot",
+      "return": 48.1
+    },
+    {
+      "player": "inocencio",
+      "return": 15.3
+    },
+    {
+      "player": "debruijn81",
+      "return": 9.8
+    },
+    {
+      "player": "pibot",
+      "return": 5.0
+    },
+    {
+      "player": "randbot",
+      "return": 1.0
+    },
+    {
+      "player": "adddriftbot2",
+      "return": -46.1
+    },
+    {
+      "player": "driftbot",
+      "return": -50.8
+    },
+    {
+      "player": "foxtrotbot",
+      "return": -60.2
+    },
+    {
+      "player": "flatbot3",
+      "return": -77.1
+    },
+    {
+      "player": "textbot",
+      "return": -77.3
+    },
+    {
+      "player": "addshiftbot3",
+      "return": -86.3
+    },
+    {
+      "player": "switchalot",
+      "return": -88.8
+    },
+    {
+      "player": "sunCrazybot",
+      "return": -100.6
+    },
+    {
+      "player": "switchbot",
+      "return": -187.5
+    },
+    {
+      "player": "peterbot",
+      "return": -191.8
+    },
+    {
+      "player": "r226bot",
+      "return": -220.2
+    },
+    {
+      "player": "freqbot2",
+      "return": -359.6
+    },
+    {
+      "player": "copybot",
+      "return": -497.5
+    },
+    {
+      "player": "rotatebot",
+      "return": -624.6
+    },
+    {
+      "player": "rockbot",
+      "return": -634.7
+    },
+    {
+      "player": "antiflatbot",
+      "return": -670.6
+    }
+  ],
+  "random_groups_of_nine": {
+    "samples": 50000,
+    "top3_fraction": 0.99378,
+    "first_fraction": 0.66776,
+    "worst_rank": 7
+  }
+}

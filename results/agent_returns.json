@@ -1,0 +1,66 @@
+{
+  "states": [
+    [
+      2,
+      2
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "fallback": true,
+  "episodes_per_bot": 10,
+  "population_return": 224.23488372093024,
+  "worst_return": -41.9,
+  "seconds_per_move": 0.0007836373889169028,
+  "returns": {
+    "actr_lag2_decay": -6.0,
+    "adddriftbot2": 137.7,
+    "addshiftbot3": 341.8,
+    "antiflatbot": 993.1,
+    "antirotnbot": 62.0,
+    "biopic": -17.7,
+    "boom": 19.3,
+    "copybot": 976.6,
+    "debruijn81": 22.9,
+    "driftbot": 128.3,
+    "flatbot3": 201.7,
+    "foxtrotbot": 360.7,
+    "freqbot2": 770.3,
+    "granite": 118.9,
+    "greenberg": -33.0,
+    "halbot": -41.9,
+    "inocencio": 211.6,
+    "iocainebot": -20.6,
+    "marble": 113.8,
+    "markov5": 5.0,
+    "markovbails": -15.4,
+    "mixed_strategy": 69.8,
+    "mod1bot": 7.2,
+    "multibot": 279.2,
+    "peterbot": 913.3,
+    "phasenbott": -6.0,
+    "pibot": -16.3,
+    "piedra": 56.6,
+    "predbot": 44.9,
+    "r226bot": 372.8,
+    "randbot": 14.8,
+    "robertot": 14.7,
+    "rockbot": 995.3,
+    "rotatebot": 992.2,
+    "russrocker4": -20.9,
+    "shofar": -2.0,
+    "sunCrazybot": 520.7,
+    "sunNervebot": -6.2,
+    "sweetrock": 44.7,
+    "switchalot": 278.7,
+    "switchbot": 489.0,
+    "textbot": 144.2,
+    "zq_move": 126.3
+  }
+}
